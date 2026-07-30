@@ -1,3 +1,5 @@
 [user]
 	email = your@email.com
 	name = kalbandenilima04-cyber
+[credential]
+	helper = store
